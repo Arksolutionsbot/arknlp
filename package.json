@@ -1,0 +1,74 @@
+{
+  "name": "@arksolutions/arknlp",
+  "version": "0.1.0",
+  "description": "TypeScript-first Arabic & Gulf NLP toolkit — UAE entity extraction, text normalization, sentiment analysis, and root extraction",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./entities": {
+      "types": "./dist/entities/index.d.ts",
+      "import": "./dist/entities/index.mjs",
+      "require": "./dist/entities/index.js"
+    },
+    "./normalize": {
+      "types": "./dist/normalize/index.d.ts",
+      "import": "./dist/normalize/index.mjs",
+      "require": "./dist/normalize/index.js"
+    },
+    "./sentiment": {
+      "types": "./dist/sentiment/index.d.ts",
+      "import": "./dist/sentiment/index.mjs",
+      "require": "./dist/sentiment/index.js"
+    },
+    "./roots": {
+      "types": "./dist/roots/index.d.ts",
+      "import": "./dist/roots/index.mjs",
+      "require": "./dist/roots/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "arabic",
+    "nlp",
+    "uae",
+    "gulf",
+    "sentiment",
+    "ner",
+    "entity-extraction",
+    "tokenization",
+    "stemming",
+    "typescript"
+  ],
+  "author": "Ark Solutions <info@arksolutionsglobal.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Arksolutionsbot/arknlp.git"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "eslint": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

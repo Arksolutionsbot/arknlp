@@ -1,6 +1,6 @@
 {
   "name": "@arksolutions/arknlp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "TypeScript-first Arabic & Gulf NLP toolkit — UAE entity extraction, text normalization, sentiment analysis, and root extraction",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -30,6 +30,11 @@
       "types": "./dist/roots/index.d.ts",
       "import": "./dist/roots/index.mjs",
       "require": "./dist/roots/index.js"
+    },
+    "./transliterate": {
+      "types": "./dist/transliterate/index.d.ts",
+      "import": "./dist/transliterate/index.mjs",
+      "require": "./dist/transliterate/index.js"
     }
   },
   "files": [

@@ -38,6 +38,9 @@ export {
 // Root extraction
 export { extractRoot, extractRoots } from "./roots";
 
+// Transliteration
+export { transliterate } from "./transliterate";
+
 // Types
 export type {
   EntityType,
@@ -52,4 +55,5 @@ export type {
   RootExtractionOptions,
   PipelineOptions,
   PipelineResult,
+  TransliterateOptions,
 } from "./types";

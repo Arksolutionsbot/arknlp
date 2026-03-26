@@ -108,6 +108,15 @@ export interface RootExtractionOptions {
   includeQuadrilateral?: boolean;
 }
 
+// ── Transliteration ───────────────────────────────────────────────
+
+export interface TransliterateOptions {
+  /** Convert output to lowercase. Default false. */
+  lowercase?: boolean;
+  /** Preserve original whitespace characters. Default true. */
+  preserveSpaces?: boolean;
+}
+
 // ── Pipeline ───────────────────────────────────────────────────────
 
 export interface PipelineOptions {
